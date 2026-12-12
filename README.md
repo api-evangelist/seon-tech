@@ -177,6 +177,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://docs.seon.io/api-reference)
 - [Getting started](https://docs.seon.io/getting-started)
 - [Pricing](https://seon.io/pricing/)
+- [Support](https://seon.io/contact-us/)
 - [Blog](https://seon.io/resources/)
 - [Terms of service](https://seon.io/legal-and-security/terms-conditions-for-in-person-events/)
 - [Privacy policy](https://seon.io/privacy-policy/)
