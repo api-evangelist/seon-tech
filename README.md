@@ -90,6 +90,12 @@ Everything profiled for SEON is published on APIs.io rather than in this reposit
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Seon Tech Webhooks](https://apis.io/asyncapis/seon-tech/seon-tech-webhooks/)
+
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
@@ -100,7 +106,21 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Seon Tech Agentic Access](https://apis.io/agentic-access/seon-tech/seon-tech-agentic-access/)
+- [SEON Agentic Access](https://apis.io/agentic-access/seon-tech/seon-tech-agentic-access/)
+
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [GenericRequest](https://apis.io/schemas/seon-tech/seon-tech-generic-request/)
+- [GenericResponse](https://apis.io/schemas/seon-tech/seon-tech-generic-response/)
+- [LabelRequest](https://apis.io/schemas/seon-tech/seon-tech-label-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Seon Tech Context](https://apis.io/jsonld/seon-tech/seon-tech-context/)
 
 #### Collections (9)
 
@@ -116,31 +136,38 @@ Postman and Open Collection request collections.
 - [SEON REST AML Labels API](https://apis.io/collections/seon-tech/open-seon-tech-labels-api/)
 - [SEON AML Phone API](https://apis.io/collections/seon-tech/open-seon-tech-phone-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SEON API Rules](https://apis.io/rules/seon-tech/seon-tech-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Seon Tech Authentication](https://apis.io/security/seon-tech/seon-tech-authentication/)
-- [Seon Tech Domain Security](https://apis.io/security/seon-tech/seon-tech-domain-security/)
-- [Seon Tech Trust Center](https://apis.io/security/seon-tech/seon-tech-trust-center/)
+- [SEON Authentication](https://apis.io/security/seon-tech/seon-tech-authentication/)
+- [SEON Domain Security](https://apis.io/security/seon-tech/seon-tech-domain-security/)
+- [SEON Trust Center](https://apis.io/security/seon-tech/seon-tech-trust-center/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Seon Tech Plans Pricing](https://apis.io/plans/seon-tech/seon-tech-plans-pricing/)
+- [SEON Plans Pricing](https://apis.io/plans/seon-tech/seon-tech-plans-pricing/)
+- [SEON Price Estimates](https://apis.io/plans/seon-tech/seon-tech-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Seon Tech Rate Limits](https://apis.io/rate-limits/seon-tech/seon-tech-rate-limits/)
+- [SEON Rate Limits](https://apis.io/rate-limits/seon-tech/seon-tech-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Seon Tech Finops](https://apis.io/finops/seon-tech/seon-tech-finops/)
+- [SEON Finops](https://apis.io/finops/seon-tech/seon-tech-finops/)
 
 ## Where to find this API
 
@@ -151,25 +178,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://docs.seon.io/getting-started)
 - [Pricing](https://seon.io/pricing/)
 - [Blog](https://seon.io/resources/)
-- [Terms of service](https://seon.io/terms-and-conditions/)
+- [Terms of service](https://seon.io/legal-and-security/terms-conditions-for-in-person-events/)
 - [Privacy policy](https://seon.io/privacy-policy/)
 - [GitHub](https://github.com/seontechnologies)
 - [Status](https://status.seon.io/)
 
 ## API Evangelist rating
 
-**Kin Score 44.1** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 53.3** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.7 |
-| Contract quality | 47.2 |
-| Contract governance | 0.0 |
-| Operational transparency | 28.9 |
+| Contract quality | 56.8 |
+| Contract governance | 13.6 |
+| Operational transparency | 33.3 |
 | Developer ergonomics | 63.1 |
-| Access clarity | 43.4 |
+| Access clarity | 66.0 |
 
-**Agent readiness 42.7** — agent-ready (gated down from agent-native)
+**Agent readiness 41.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -194,6 +221,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
 
